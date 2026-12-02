@@ -79,7 +79,6 @@
 #### 📋 <a href="https://github.com/SwEg21-03-07-FoP/FoP-I-Exercises-Solution/blob/main/Chapter-3%20Flow%20Controls/3.0%20summary%20of%20chapter.md">Chapter Summary Note </a>
 #### 💻 <a href="#"> Practice Exercises </a>  
 <ul>
-  <li><a href="#">Practical Excercise </a></li>
   <li><a href="https://github.com/SwEg21-03-07-FoP/FoP_I_Chapter_Three/blob/main/Ch3_ Worksheet_Based_Exercises.pdf">Worksheet-Based Excercise </a></li>
   <li><a href="#">Exercises Solutions</a></li>
 </ul>
