@@ -126,7 +126,16 @@
       <li><a href="https://github.com/SwEg21-03-07-FoP/FoP-I-Exercises-Solution/blob/main/Chapter-3%20Flow%20Controls/3.14 factorial.cpp">Factorial: using all types of loop </a></li>
 </ul>
 
-### Chapter-4: Array and Strings
+<h2> Chapter-4: Array and Strings </h2>
+
+#### 📝 <a href="https://sweg21-03-07-fop.github.io/FoP_I_Chapter_Four/"> Lecture Note </a>
+#### 💻 <a href="#"> Practice Exercises </a>  
+<ul>
+  <li><a href="h#f">Worksheet-Based Excercise </a></li>
+  <li><a href="#">Worksheet-Based Excercise Solutions</a></li>
+</ul>
+
+#### ❓<a href="#">Ch3 Revision Quiz - MCQ </a>  
 
  ##### Activity 4.1: Array and String Initialization
  <ul>
