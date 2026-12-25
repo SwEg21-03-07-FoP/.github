@@ -135,7 +135,7 @@
   <li><a href="#">Worksheet-Based Excercise Solutions</a></li>
 </ul>
 
-#### ❓<a href="#">Ch3 Revision Quiz - MCQ </a>  
+#### ❓<a href="https://github.com/SwEg21-03-07-FoP/FoP_I_Chapter_Four/blob/main/Ch4_Revision_Quiz_MCQ.pdf">Ch4 Revision Quiz - MCQ </a>  
 
  ##### Activity 4.1: Array and String Initialization
  <ul>
