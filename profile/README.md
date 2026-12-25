@@ -85,7 +85,7 @@
 
 #### ❓Ch3 Revision MCQs 
 <ul>
-  <li><a href="https://github.com/SwEg21-03-07-FoP/FoP_I_Chapter_Three/blob/main/Ch3_Revision_Quiz_MCQ.pdf">Ch3 Revision Quiz 1 - MCQ </a></li>li>
+  <li><a href="https://github.com/SwEg21-03-07-FoP/FoP_I_Chapter_Three/blob/main/Ch3_Revision_Quiz_MCQ.pdf">Ch3 Revision Quiz 1 - MCQ </a></li>
   <li><a href="https://github.com/SwEg21-03-07-FoP/FoP-I-Exercises-Solution/blob/main/MCQs%20-%20Review%20Questions/MCQ%20-%20Flow%20controls.md">Ch3 Revision Quiz 1 - MCQ</a></li>
 </ul>
 
