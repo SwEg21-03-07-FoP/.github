@@ -179,7 +179,7 @@
 #### 📝 <a href="https://sweg21-03-07-fop.github.io/FoP_I_Chapter_Five/"> Lecture Note </a>
 #### 💻 <a href="#"> Practice Exercises </a>  
 <ul>
-  <li><a href="#>Worksheet-Based Excercise </a></li>
+  <li><a href="#">Worksheet-Based Excercise </a></li>
   <li><a href="#">Worksheet-Based Excercise Solutions</a></li>
 </ul>
 
