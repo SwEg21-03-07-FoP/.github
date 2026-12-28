@@ -135,8 +135,8 @@
 #### 📝 <a href="https://sweg21-03-07-fop.github.io/FoP_I_Chapter_Four/"> Lecture Note </a>
 #### 💻 <a href="#"> Practice Exercises </a>  
 <ul>
-  <li><a href="h#f">Worksheet-Based Excercise </a></li>
-  <li><a href="#">Worksheet-Based Excercise Solutions</a></li>
+  <li><a href="https://github.com/SwEg21-03-07-FoP/FoP_I_Chapter_Five/blob/main/Ch5_Worksheet_Based_Exercises.pdf">Worksheet-Based Excercise </a></li>
+  <li><a href="https://github.com/SwEg21-03-07-FoP/FoP_I_Chapter_Five/blob/main/Ch5_Worksheet_Solutions.pdf">Worksheet-Based Excercise Solutions</a></li>
 </ul>
 
 #### ❓<a href="https://github.com/SwEg21-03-07-FoP/FoP_I_Chapter_Four/blob/main/Ch4_Revision_Quiz_MCQ.pdf">Ch4 Revision Quiz - MCQ </a>  
