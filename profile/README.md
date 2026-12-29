@@ -183,5 +183,6 @@
   <li><a href="https://github.com/SwEg21-03-07-FoP/FoP_I_Chapter_Five/blob/main/Ch5_Worksheet_Solutions.pdf">Worksheet-Based Excercise Solutions</a></li>
 </ul>
 
-#### ❓<a href="https://github.com/SwEg21-03-07-FoP/FoP_I_Chapter_Five/blob/main/Ch5_Revision_Quiz_MCQ.pdf">Ch4 Revision Quiz - MCQ </a>  
+#### ❓<a href="https://github.com/SwEg21-03-07-FoP/FoP_I_Chapter_Five/blob/main/Ch5_Revision_Quiz_MCQ.pdf">Ch5 Revision Quiz - MCQ </a>
+#### ✏️<a href="https://github.com/SwEg21-03-07-FoP/FoP_I_Chapter_Five/blob/main/Ch5_Class_Activity_with_Answers.pdf">Ch5 Class Activity with Answr </a>  
 
